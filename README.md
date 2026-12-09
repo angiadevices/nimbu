@@ -4,6 +4,9 @@
 
 Using switched 3.5mm jacks, Nimbu internally cross-patches two complementary feedback loops (one routed through an active **2-band Baxandall EQ** and the other through an **LED soft-clipped summing bus**) so you can play generative drones, resonant sweeps, and chaotic rhythmic pulses with **zero patch cables**. Plugging external gear into the jacks automatically breaks the internal loops and turns it into a 4-channel utility mixer or dub-style FX feedback loop.
 
+![Nimbu Signal Flow Diagram](1796821320734.png)
+
+
 ---
 
 ## Features
